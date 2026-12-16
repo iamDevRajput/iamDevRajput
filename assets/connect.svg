@@ -114,8 +114,8 @@
     <circle cx="464" cy="223" r="20" fill="#ff4f8b"/>
     <path d="M457 217 L452 223 L457 229 M471 217 L476 223 L471 229 M466 215 L462 231" stroke="#0b0a17" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="500" y="206" class="conn-mono" font-size="10" font-weight="600" fill="#ff4f8b">FEATURED REPOSITORIES</text>
-    <text x="500" y="228" class="conn-display" font-size="16" font-weight="700" fill="#f4f6fb">KisaanSaathi · RAG Copilot · SyncSpace-App</text>
-    <text x="500" y="248" class="conn-mono" font-size="10.5" fill="#9aa0b8">Full-stack web, ML &amp; Agentic AI builds</text>
+    <text x="500" y="228" class="conn-display" font-size="16" font-weight="700" fill="#f4f6fb">UPI Mesh · RAG Copilot · SyncSpace</text>
+    <text x="500" y="248" class="conn-mono" font-size="10.5" fill="#9aa0b8">Java Microservices, Full-Stack &amp; Agentic AI builds</text>
     <g>
       <animateTransform attributeName="transform" type="translate"
         values="0,0; 6,0; 0,0" keyTimes="0; 0.5; 1"
@@ -129,7 +129,7 @@
     <circle cx="464" cy="325" r="6" fill="none" stroke="#0b0a17" stroke-width="2.2"/><circle cx="464" cy="325" r="2" fill="#0b0a17"/>
     <text x="500" y="308" class="conn-mono" font-size="10" font-weight="600" fill="#2bd9ff">OPPORTUNITIES &amp; LOCATION</text>
     <text x="500" y="330" class="conn-display" font-size="16" font-weight="700" fill="#f4f6fb">Noida, India · B.Tech IT (JSSATE)</text>
-    <text x="500" y="350" class="conn-mono" font-size="10.5" fill="#9aa0b8">Open to Full Stack &amp; Software Engineering roles</text>
+    <text x="500" y="350" class="conn-mono" font-size="10.5" fill="#9aa0b8">Open to Java Full-Stack, Backend &amp; Applied AI roles</text>
     <g>
       <animateTransform attributeName="transform" type="translate"
         values="0,0; 6,0; 0,0" keyTimes="0; 0.5; 1"
@@ -138,5 +138,5 @@
     </g>
   </g>
 
-  <text x="653" y="395" text-anchor="middle" class="conn-mono" font-size="10.5" fill="#7c82a1">Use the clickable GitHub link below this image in README.md</text>
+  <text x="653" y="395" text-anchor="middle" class="conn-mono" font-size="10.5" fill="#7c82a1">Click GitHub, LinkedIn &amp; Email links below in README.md</text>
 </svg>

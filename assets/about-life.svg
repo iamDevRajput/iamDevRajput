@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 385" width="920" height="385" role="img" aria-labelledby="about-title about-desc">
   <title id="about-title">Capabilities and Professional Interests</title>
-  <desc id="about-desc">Core engineering capabilities alongside a rotating three-slide interests showcase: Full Stack Development, AI, LLMs and RAG, and DSA and Problem Solving.</desc>
+  <desc id="about-desc">Core engineering capabilities alongside a rotating three-slide interests showcase: Java and Microservices, GenAI, RAG and Agents, and Full-Stack and Systems.</desc>
   <defs>
     
     <linearGradient id="about-border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -93,26 +93,26 @@
     <g transform="translate(54,112)">
       <rect x="0" y="0" width="388" height="48" rx="10" fill="#151430" stroke="#28264a" stroke-width="1"/>
       <rect x="0" y="10" width="3.5" height="28" rx="2" fill="#2bd9ff"/>
-      <text x="16" y="21" class="about-display" font-size="14" font-weight="700" fill="#f4f6fb">Full-Stack Web Systems</text>
-      <text x="16" y="38" class="about-mono" font-size="11" fill="#9aa0b8">React.js · Next.js · Node.js · Express</text>
+      <text x="16" y="21" class="about-display" font-size="14" font-weight="700" fill="#f4f6fb">Java Backend &amp; Microservices</text>
+      <text x="16" y="38" class="about-mono" font-size="11" fill="#9aa0b8">Java · Spring Boot · Spring AI · Kafka · Redis</text>
     </g>
     <g transform="translate(54,172)">
       <rect x="0" y="0" width="388" height="48" rx="10" fill="#151430" stroke="#28264a" stroke-width="1"/>
       <rect x="0" y="10" width="3.5" height="28" rx="2" fill="#ff4f8b"/>
-      <text x="16" y="21" class="about-display" font-size="14" font-weight="700" fill="#f4f6fb">Databases &amp; Schema Design</text>
-      <text x="16" y="38" class="about-mono" font-size="11" fill="#9aa0b8">MongoDB · PostgreSQL · MySQL · Prisma</text>
+      <text x="16" y="21" class="about-display" font-size="14" font-weight="700" fill="#f4f6fb">Full-Stack Web Systems</text>
+      <text x="16" y="38" class="about-mono" font-size="11" fill="#9aa0b8">React.js · Next.js · Node.js · FastAPI · TypeScript</text>
     </g>
     <g transform="translate(54,232)">
       <rect x="0" y="0" width="388" height="48" rx="10" fill="#151430" stroke="#28264a" stroke-width="1"/>
       <rect x="0" y="10" width="3.5" height="28" rx="2" fill="#2bd9ff"/>
-      <text x="16" y="21" class="about-display" font-size="14" font-weight="700" fill="#f4f6fb">Auth &amp; Real-Time APIs</text>
-      <text x="16" y="38" class="about-mono" font-size="11" fill="#9aa0b8">JWT · NextAuth.js · Socket.io · REST</text>
+      <text x="16" y="21" class="about-display" font-size="14" font-weight="700" fill="#f4f6fb">Databases, Auth &amp; Messaging</text>
+      <text x="16" y="38" class="about-mono" font-size="11" fill="#9aa0b8">PostgreSQL · MySQL · MongoDB · OAuth2 · RabbitMQ</text>
     </g>
     <g transform="translate(54,292)">
       <rect x="0" y="0" width="388" height="48" rx="10" fill="#151430" stroke="#28264a" stroke-width="1"/>
       <rect x="0" y="10" width="3.5" height="28" rx="2" fill="#ff4f8b"/>
-      <text x="16" y="21" class="about-display" font-size="14" font-weight="700" fill="#f4f6fb">AI, LLMs &amp; Agentic RAG</text>
-      <text x="16" y="38" class="about-mono" font-size="11" fill="#9aa0b8">LLM APIs · RAG · LangGraph · Vector DB</text>
+      <text x="16" y="21" class="about-display" font-size="14" font-weight="700" fill="#f4f6fb">GenAI, RAG &amp; AI Agents</text>
+      <text x="16" y="38" class="about-mono" font-size="11" fill="#9aa0b8">RAG · LangGraph · MCP · Pinecone · ChromaDB</text>
     </g>
   </g>
 
@@ -137,26 +137,26 @@
     <g opacity="1">
       <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.31;0.333;0.975;1" dur="12s" begin="0s" repeatCount="indefinite"/>
       <text x="502" y="156" class="about-mono" font-size="11" font-weight="600" fill="#2bd9ff">01 / INTERESTS</text>
-      <text x="502" y="192" class="about-display" font-size="25" font-weight="700" fill="#f4f6fb">Full Stack Development</text>
-      <text x="502" y="226" class="about-display" font-size="14" fill="#c7cce2">Designing end-to-end web products with clean</text>
-      <text x="502" y="248" class="about-display" font-size="14" fill="#c7cce2">REST APIs, relational/NoSQL models, and fast UIs.</text>
-      <rect x="502.0" y="276" width="122.0" height="28" rx="8" fill="#191836" stroke="#2bd9ff" stroke-opacity="0.45" stroke-width="1"/><text x="563.0" y="294" text-anchor="middle" class="about-mono" font-size="10.5" fill="#e8eaf6">React / Next.js</text><rect x="632.0" y="276" width="115.2" height="28" rx="8" fill="#191836" stroke="#2bd9ff" stroke-opacity="0.45" stroke-width="1"/><text x="689.6" y="294" text-anchor="middle" class="about-mono" font-size="10.5" fill="#e8eaf6">Node &amp; Express</text><rect x="755.2" y="276" width="128.8" height="28" rx="8" fill="#191836" stroke="#2bd9ff" stroke-opacity="0.45" stroke-width="1"/><text x="819.6" y="294" text-anchor="middle" class="about-mono" font-size="10.5" fill="#e8eaf6">Postgres &amp; Mongo</text>
+      <text x="502" y="192" class="about-display" font-size="25" font-weight="700" fill="#f4f6fb">Java &amp; Microservices</text>
+      <text x="502" y="226" class="about-display" font-size="14" fill="#c7cce2">Designing distributed Spring Boot services with</text>
+      <text x="502" y="248" class="about-display" font-size="14" fill="#c7cce2">Kafka, Redis caching, API gateways, and Docker.</text>
+      <rect x="502.0" y="276" width="104.0" height="28" rx="8" fill="#191836" stroke="#2bd9ff" stroke-opacity="0.45" stroke-width="1"/><text x="554.0" y="294" text-anchor="middle" class="about-mono" font-size="10.5" fill="#e8eaf6">Spring Boot</text><rect x="614.0" y="276" width="112.0" height="28" rx="8" fill="#191836" stroke="#2bd9ff" stroke-opacity="0.45" stroke-width="1"/><text x="670.0" y="294" text-anchor="middle" class="about-mono" font-size="10.5" fill="#e8eaf6">Kafka &amp; Redis</text><rect x="734.0" y="276" width="114.0" height="28" rx="8" fill="#191836" stroke="#2bd9ff" stroke-opacity="0.45" stroke-width="1"/><text x="791.0" y="294" text-anchor="middle" class="about-mono" font-size="10.5" fill="#e8eaf6">Docker &amp; K8s</text>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.31;0.333;0.645;0.667;1" dur="12s" begin="0s" repeatCount="indefinite"/>
       <text x="502" y="156" class="about-mono" font-size="11" font-weight="600" fill="#ff4f8b">02 / INTERESTS</text>
-      <text x="502" y="192" class="about-display" font-size="25" font-weight="700" fill="#f4f6fb">AI, LLMs &amp; RAG</text>
-      <text x="502" y="226" class="about-display" font-size="14" fill="#c7cce2">Exploring multi-step agentic workflows, vector</text>
-      <text x="502" y="248" class="about-display" font-size="14" fill="#c7cce2">retrieval pipelines, and grounded LLM applications.</text>
-      <rect x="502.0" y="276" width="74.4" height="28" rx="8" fill="#191836" stroke="#ff4f8b" stroke-opacity="0.45" stroke-width="1"/><text x="539.2" y="294" text-anchor="middle" class="about-mono" font-size="10.5" fill="#e8eaf6">LLM APIs</text><rect x="584.4" y="276" width="94.8" height="28" rx="8" fill="#191836" stroke="#ff4f8b" stroke-opacity="0.45" stroke-width="1"/><text x="631.8" y="294" text-anchor="middle" class="about-mono" font-size="10.5" fill="#e8eaf6">Agentic RAG</text><rect x="687.2" y="276" width="115.2" height="28" rx="8" fill="#191836" stroke="#ff4f8b" stroke-opacity="0.45" stroke-width="1"/><text x="744.8" y="294" text-anchor="middle" class="about-mono" font-size="10.5" fill="#e8eaf6">AI Integration</text>
+      <text x="502" y="192" class="about-display" font-size="25" font-weight="700" fill="#f4f6fb">GenAI, RAG &amp; Agents</text>
+      <text x="502" y="226" class="about-display" font-size="14" fill="#c7cce2">Building evidence-graded RAG, Spring AI, MCP,</text>
+      <text x="502" y="248" class="about-display" font-size="14" fill="#c7cce2">and multi-step LangGraph workflows for production.</text>
+      <rect x="502.0" y="276" width="104.0" height="28" rx="8" fill="#191836" stroke="#ff4f8b" stroke-opacity="0.45" stroke-width="1"/><text x="554.0" y="294" text-anchor="middle" class="about-mono" font-size="10.5" fill="#e8eaf6">Agentic RAG</text><rect x="614.0" y="276" width="128.0" height="28" rx="8" fill="#191836" stroke="#ff4f8b" stroke-opacity="0.45" stroke-width="1"/><text x="678.0" y="294" text-anchor="middle" class="about-mono" font-size="10.5" fill="#e8eaf6">Spring AI &amp; MCP</text><rect x="750.0" y="276" width="96.0" height="28" rx="8" fill="#191836" stroke="#ff4f8b" stroke-opacity="0.45" stroke-width="1"/><text x="798.0" y="294" text-anchor="middle" class="about-mono" font-size="10.5" fill="#e8eaf6">LangGraph</text>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.645;0.667;0.975;1" dur="12s" begin="0s" repeatCount="indefinite"/>
       <text x="502" y="156" class="about-mono" font-size="11" font-weight="600" fill="#2bd9ff">03 / INTERESTS</text>
-      <text x="502" y="192" class="about-display" font-size="25" font-weight="700" fill="#f4f6fb">DSA &amp; Problem Solving</text>
-      <text x="502" y="226" class="about-display" font-size="14" fill="#c7cce2">Practicing algorithms and data structures in C++</text>
-      <text x="502" y="248" class="about-display" font-size="14" fill="#c7cce2">to write predictable, scalable software systems.</text>
-      <rect x="502.0" y="276" width="72.0" height="28" rx="8" fill="#191836" stroke="#2bd9ff" stroke-opacity="0.45" stroke-width="1"/><text x="538.0" y="294" text-anchor="middle" class="about-mono" font-size="10.5" fill="#e8eaf6">C++</text><rect x="582.0" y="276" width="88.0" height="28" rx="8" fill="#191836" stroke="#2bd9ff" stroke-opacity="0.45" stroke-width="1"/><text x="626.0" y="294" text-anchor="middle" class="about-mono" font-size="10.5" fill="#e8eaf6">Algorithms</text><rect x="678.0" y="276" width="108.4" height="28" rx="8" fill="#191836" stroke="#2bd9ff" stroke-opacity="0.45" stroke-width="1"/><text x="732.2" y="294" text-anchor="middle" class="about-mono" font-size="10.5" fill="#e8eaf6">System Design</text>
+      <text x="502" y="192" class="about-display" font-size="25" font-weight="700" fill="#f4f6fb">Full-Stack &amp; Systems</text>
+      <text x="502" y="226" class="about-display" font-size="14" fill="#c7cce2">Shipping clean React/Next.js UIs, FastAPI/Node</text>
+      <text x="502" y="248" class="about-display" font-size="14" fill="#c7cce2">backends, observability, and C++ DSA foundations.</text>
+      <rect x="502.0" y="276" width="120.0" height="28" rx="8" fill="#191836" stroke="#2bd9ff" stroke-opacity="0.45" stroke-width="1"/><text x="562.0" y="294" text-anchor="middle" class="about-mono" font-size="10.5" fill="#e8eaf6">React / Next.js</text><rect x="630.0" y="276" width="116.0" height="28" rx="8" fill="#191836" stroke="#2bd9ff" stroke-opacity="0.45" stroke-width="1"/><text x="688.0" y="294" text-anchor="middle" class="about-mono" font-size="10.5" fill="#e8eaf6">JUnit &amp; Pytest</text><rect x="754.0" y="276" width="114.0" height="28" rx="8" fill="#191836" stroke="#2bd9ff" stroke-opacity="0.45" stroke-width="1"/><text x="811.0" y="294" text-anchor="middle" class="about-mono" font-size="10.5" fill="#e8eaf6">Observability</text>
     </g>
     <text x="502" y="338" class="about-mono" font-size="10.5" fill="#7c82a1">B.Tech IT · JSSATE Noida · Interned at MTTF</text>
   </g>
