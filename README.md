@@ -1,12 +1,12 @@
 <div align="center">
 
-![Intro](./assets/hero.svg?v=2)
+![Intro](./assets/hero.svg?v=20261217)
 
-![About](./assets/about-life.svg?v=2)
+![About](./assets/about-life.svg?v=20261217)
 
-![Stack](./assets/stack.svg?v=2)
+![Stack](./assets/stack.svg?v=20261217)
 
-![ID](./assets/id-dashboard.svg?v=2)
+![ID](./assets/id-dashboard.svg?v=20261217)
 
 </div>
 
@@ -54,9 +54,8 @@
 
 <div align="center">
 
-![Connect](./assets/connect.svg?v=2)
+![Connect](./assets/connect.svg?v=20261217)
 
-**Connect:**
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-iamdevrajput-0b0a17?style=for-the-badge&logo=linkedin&logoColor=2bd9ff)](https://www.linkedin.com/in/iamdevrajput/)
 [![GitHub](https://img.shields.io/badge/GitHub-@iamDevRajput-0b0a17?style=for-the-badge&logo=github&logoColor=ff4f8b)](https://github.com/iamDevRajput)
 [![Email](https://img.shields.io/badge/Email-devrajput.tech%40gmail.com-0b0a17?style=for-the-badge&logo=gmail&logoColor=2bd9ff)](mailto:devrajput.tech@gmail.com)
